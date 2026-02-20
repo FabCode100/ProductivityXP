@@ -1,0 +1,95 @@
+/* Task List Board Layout */
+.task-list__board {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.task-board-section {
+    background: transparent;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+
+.boss-title {
+    color: var(--danger);
+    border-bottom-color: rgba(239, 68, 68, 0.3);
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.3);
+}
+
+.daily-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.category-group {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 1rem;
+}
+
+.category-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--text-muted);
+}
+
+.dot-trabalho {
+    background: var(--cat-trabalho);
+    box-shadow: 0 0 8px var(--cat-trabalho);
+}
+
+.dot-estudo {
+    background: var(--cat-estudo);
+    box-shadow: 0 0 8px var(--cat-estudo);
+}
+
+.dot-saúde {
+    background: var(--cat-saude);
+    box-shadow: 0 0 8px var(--cat-saude);
+}
+
+.dot-pessoal {
+    background: var(--cat-pessoal);
+    box-shadow: 0 0 8px var(--cat-pessoal);
+}
+
+.category-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.empty-board {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-muted);
+    font-style: italic;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius);
+}
