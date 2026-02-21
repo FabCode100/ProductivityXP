@@ -26,15 +26,15 @@ app.use(cors(corsOptions));
 app.use(express.json());
 
 // ── Routes ────────────────────────────────────────────────────────────────────
-app.use('/auth', authRoutes);
-app.use('/users', userRoutes);
-app.use('/tasks', taskRoutes);
-app.use('/xp', xpRoutes);
-app.use('/rankings', rankingRoutes);
-app.use('/stats', statsRoutes);
-app.use('/seasons', seasonRoutes);
-app.use('/missions', missionsRoutes);
-app.use('/ai', require('./modules/ai/ai.routes'));
+app.use('/api/auth', authRoutes);
+app.use('/api/users', userRoutes);
+app.use('/api/tasks', taskRoutes);
+app.use('/api/xp', xpRoutes);
+app.use('/api/rankings', rankingRoutes);
+app.use('/api/stats', statsRoutes);
+app.use('/api/seasons', seasonRoutes);
+app.use('/api/missions', missionsRoutes);
+app.use('/api/ai', require('./modules/ai/ai.routes'));
 
 // ── Health check ──────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => res.json({ status: 'ok' }));
