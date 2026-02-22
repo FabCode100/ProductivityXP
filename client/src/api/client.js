@@ -4,7 +4,7 @@ import { useAuthStore } from '../features/auth/useAuthStore';
 const API_URL = import.meta.env.VITE_API_URL;
 
 const client = axios.create({
-    baseURL: API_URL,
+    baseURL: `${API_URL}/api`,
     withCredentials: true,
 });
 
@@ -30,7 +30,7 @@ client.interceptors.response.use(
 
             try {
                 const { data } = await axios.post(
-                    `${API_URL}/auth/refresh`,
+                    `${API_URL}/api/auth/refresh`,
                     { refreshToken }
                 );
 
